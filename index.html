@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Quality Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">✦ PromptCheck</div>
+        <p>AI Prompt Quality Checker</p>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h1>Check Your AI Prompt Quality</h1>
+            <p>
+                Evaluate your prompt and discover how to make it
+                clearer, smarter and more effective.
+            </p>
+        </section>
+
+        <div class="main-grid">
+
+            <!-- LEFT SIDE: PROMPT INPUT -->
+
+            <section class="card input-card">
+
+                <div class="card-heading">
+                    <h2>✍️ Enter Your Prompt</h2>
+                    <span class="tag">Input</span>
+                </div>
+
+                <label for="promptInput">Your AI Prompt</label>
+
+                <textarea
+                    id="promptInput"
+                    placeholder="Example: Act as a teacher. Explain artificial intelligence to college students in simple language. Include examples and keep the explanation under 300 words. Present the answer in bullet points."
+                ></textarea>
+
+                <p class="helper">
+                    Tip: Include role, task, context, constraints and output format.
+                </p>
+
+                <div class="button-group">
+                    <button id="checkBtn" class="check-btn">
+                        🔍 Check Prompt
+                    </button>
+
+                    <button id="clearBtn" class="clear-btn">
+                        ↻ Clear
+                    </button>
+                </div>
+
+                <div id="errorMessage" class="error-message"></div>
+
+                <div class="sample-box">
+                    <h3>💡 Sample Prompt</h3>
+                    <p>
+                        Act as a computer science teacher.
+                        Explain machine learning to first-year college
+                        students with simple examples. Keep the answer
+                        under 200 words and present it using bullet points.
+                    </p>
+                    <button id="sampleBtn" class="sample-btn">
+                        Use Sample Prompt
+                    </button>
+                </div>
+
+            </section>
+
+
+            <!-- RIGHT SIDE: ANALYSIS RESULT -->
+
+            <section class="card result-card">
+
+                <div class="card-heading">
+                    <h2>📊 Analysis Result</h2>
+                    <span class="tag">Result</span>
+                </div>
+
+                <div class="score-section">
+                    <div class="score-circle">
+                        <span id="score">0</span>
+                        <small>/ 100</small>
+                    </div>
+
+                    <h3 id="rating">Not Checked Yet</h3>
+                    <p id="ratingMessage">
+                        Enter your prompt and click Check Prompt.
+                    </p>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-heading">
+                        <span>Prompt Quality Score</span>
+                        <span id="progressText">0%</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div id="progressBar" class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <div class="components-section">
+                    <h3>Prompt Components</h3>
+
+                    <div id="componentResults">
+
+                        <div class="component">
+                            <span>Role</span>
+                            <span class="pending">—</span>
+                            <b>20 Marks</b>
+                        </div>
+
+                        <div class="component">
+                            <span>Task</span>
+                            <span class="pending">—</span>
+                            <b>20 Marks</b>
+                        </div>
+
+                        <div class="component">
+                            <span>Context</span>
+                            <span class="pending">—</span>
+                            <b>20 Marks</b>
+                        </div>
+
+                        <div class="component">
+                            <span>Constraints</span>
+                            <span class="pending">—</span>
+                            <b>20 Marks</b>
+                        </div>
+
+                        <div class="component">
+                            <span>Output Format</span>
+                            <span class="pending">—</span>
+                            <b>20 Marks</b>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="suggestion-section">
+                    <h3>💡 Improvement Suggestions</h3>
+                    <div id="suggestions">
+                        <p>Your improvement suggestions will appear here.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+        </div>
+
+        <footer>
+            <p>Made for College Students | AI Prompt Engineering</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
